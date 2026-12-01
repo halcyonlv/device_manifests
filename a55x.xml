@@ -14,9 +14,9 @@
     <project path="device/samsung_slsi/sepolicy" name="android_device_samsung_slsi_sepolicy" remote="lineage" />
     <project path="hardware/samsung" name="hardware_samsung" remote="halcyon" revision="17.0" />
     <project path="hardware/samsung_slsi/nfc" name="hardware_samsung_slsi_nfc" remote="halcyon" />
-    <project path="hardware/samsung_slsi/libbt" name="hardware_samsung_slsi_libbt" remote="lineage" />
-    <project path="hardware/samsung_slsi/scsc_wifibt/wifi_hal" name="hardware_samsung_slsi_scsc_wifibt_wifi_hal" remote="lineage" />
-    <project path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib" name="hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib" remote="lineage" />
+    <project path="hardware/samsung_slsi/libbt" name="android_hardware_samsung_slsi_libbt" remote="lineage" />
+    <project path="hardware/samsung_slsi/scsc_wifibt/wifi_hal" name="android_hardware_samsung_slsi_scsc_wifibt_wifi_hal" remote="lineage" />
+    <project path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib" name="android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib" remote="lineage" />
     <project path="hardware/samsung_slsi-linaro/codec2" name="android_hardware_samsung_slsi-linaro_codec2" remote="lineage" />
     <project path="hardware/samsung_slsi-linaro/config" name="android_hardware_samsung_slsi-linaro_config" remote="lineage" />
     <project path="hardware/samsung_slsi-linaro/exynos" name="android_hardware_samsung_slsi-linaro_exynos" remote="lineage" />
