@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Samsung galaxy A55 5G (a55x) Device Manifest for Halcyon 17.0-->
+
+    <!-- Device core repos -->
+    <!-- Must be pushed into Halcyon organisation without exception -->
+    <project path="device/samsung/a55x" name="device_samsung_a55x" remote="halcyon-device" />
+    <project path="kernel/samsung/a55x" name="kernel_samsung_a55x" remote="halcyon-device" />
+    <project path="vendor/samsung/a55x" name="vendor_samsung_a55x" remote="halcyon-blobs" />
+
+    <!-- Misc Dependencies -->
+    <!-- Temporarily allowed to fetch misc deps outside of halcyon remotes -->
+    <!-- Once everything is merged to halcyon remotes, external remotes WILL NOT BE ALLOWED -->
+    <project path="device/samsung_slsi/sepolicy" name="android_device_samsung_slsi_sepolicy" remote="lineage" />
+    <project path="hardware/samsung" name="hardware_samsung" remote="halcyon" revision="17.0" />
+    <project path="hardware/samsung_slsi/nfc" name="hardware_samsung_slsi_nfc" remote="halcyon" />
+    <project path="hardware/samsung_slsi/libbt" name="hardware_samsung_slsi_libbt" remote="lineage" />
+    <project path="hardware/samsung_slsi/scsc_wifibt/wifi_hal" name="hardware_samsung_slsi_scsc_wifibt_wifi_hal" remote="lineage" />
+    <project path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib" name="hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/codec2" name="android_hardware_samsung_slsi-linaro_codec2" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/config" name="android_hardware_samsung_slsi-linaro_config" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/exynos" name="android_hardware_samsung_slsi-linaro_exynos" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/exynos5" name="android_hardware_samsung_slsi-linaro_exynos5" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/graphics" name="android_hardware_samsung_slsi-linaro_graphics" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/interfaces" name="android_hardware_samsung_slsi-linaro_interfaces" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/openmax" name="android_hardware_samsung_slsi-linaro_openmax" remote="lineage" />
+    <project path="hardware/samsung_slsi-linaro/sgpu" name="android_hardware_samsung_slsi-linaro_sgpu" remote="lineage" />
+
+</manifest>
