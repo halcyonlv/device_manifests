@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <!-- moto g34 / 45 5G (fogos) Device Manifest for Halcyon 17.0-->
+    <!-- Motorola Moto G34 / G45 5G (fogos), SM6375 with kernel 6.1 -->
 
-    <!-- Device core repos -->
-    <!-- Must be pushed into Halcyon organisation without exception -->
-    <project name="device_motorola_knoir" path="device/motorola/knoir" remote="halcyon-device" />
-    <project name="kernel_motorola_knoir" path="kernel/motorola/knoir" remote="halcyon-device" />
+    <!-- Core device repositories -->
+    <project name="device_motorola_sm6375-common" path="device/motorola/sm6375-common" remote="halcyon-device" />
+    <project name="device_motorola_fogos" path="device/motorola/fogos" remote="halcyon-device" />
+    <project name="device_motorola_fogos-kernel" path="device/motorola/fogos-kernel" remote="halcyon-device" />
 
-    <project name="vendor_motorola_fogos" path="vendor/motorola/fogos" remote="halcyon-blobs" />
-    <project name="vendor_motorola_knoir" path="vendor/motorola/knoir" remote="halcyon-blobs" />
+    <!-- Vendor blobs remain on Sedona until their Halcyon 17.0 branches are available. -->
+    <remote name="sedona61-blobs" fetch="https://github.com/Motorola-Sedona61" revision="lineage-24.0" />
+    <project name="proprietary_vendor_motorola_sm6375-common" path="vendor/motorola/sm6375-common" remote="sedona61-blobs" clone-depth="1" />
+    <project name="proprietary_vendor_motorola_fogos" path="vendor/motorola/fogos" remote="sedona61-blobs" clone-depth="1" />
 
-    <!-- Misc Dependencies -->
-    <!-- Temporarily allowed to fetch misc deps outside of halcyon remotes -->
-    <!-- Once everything is merged to halcyon remotes, external remotes WILL NOT BE ALLOWED -->
+    <!-- Shared hardware and app dependencies. SM6375 6.1 HALs are in the platform manifest. -->
     <project name="hardware_motorola" path="hardware/motorola" remote="halcyon" />
     <project name="hardware_samsung_slsi_nfc" path="hardware/samsung_slsi/nfc" remote="halcyon" />
+    <project name="packages_halcyon_apps_Dolby" path="packages/halcyon/apps/Dolby" remote="halcyon" />
 </manifest>
