@@ -7,10 +7,9 @@
     <project name="device_motorola_fogos" path="device/motorola/fogos" remote="halcyon-device" />
     <project name="device_motorola_fogos-kernel" path="device/motorola/fogos-kernel" remote="halcyon-device" />
 
-    <!-- Vendor blobs remain on Sedona until their Halcyon 17.0 branches are available. -->
-    <remote name="sedona61-blobs" fetch="https://github.com/Motorola-Sedona61" revision="lineage-24.0" />
-    <project name="proprietary_vendor_motorola_sm6375-common" path="vendor/motorola/sm6375-common" remote="sedona61-blobs" clone-depth="1" />
-    <project name="proprietary_vendor_motorola_fogos" path="vendor/motorola/fogos" remote="sedona61-blobs" clone-depth="1" />
+    <!-- Vendor repositories -->
+    <project name="vendor_motorola_sm6375-common" path="vendor/motorola/sm6375-common" remote="halcyon-blobs" clone-depth="1" />
+    <project name="vendor_motorola_fogos" path="vendor/motorola/fogos" remote="halcyon-blobs" clone-depth="1" />
 
     <!-- Shared hardware and app dependencies. SM6375 6.1 HALs are in the platform manifest. -->
     <project name="hardware_motorola" path="hardware/motorola" remote="halcyon" />
