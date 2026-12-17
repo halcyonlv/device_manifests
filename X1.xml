@@ -6,9 +6,9 @@
     <!-- Must be pushed into Halcyon organisation without exception -->
     <project name="device_advan_X1" path="device/advan/X1" remote="halcyon-device" />
     <project name="device_advan_X1-kernel" path="device/advan/X1-kernel" remote="halcyon-device" />
-    <project name="device_prize_camera" path="device/prize/pricamera" remote="halcyon-device" />
+    <project name="device_prize_camera" path="device/prize/camera" remote="halcyon-device" />
     <project name="vendor_advan_X1" path="vendor/advan/X1" remote="halcyon-blobs" />
-    <project name="vendor_prize_camera" path="vendor/prize/pricamera" remote="halcyon-blobs" />
+    <project name="vendor_prize_camera" path="vendor/prize/camera" remote="halcyon-blobs" />
 
     <!-- Misc Dependencies -->
     <!-- Temporarily allowed to fetch misc deps outside of halcyon remotes -->
