@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <!-- Motorola Edge 40 (lyriq) Device Manifest for Halcyon 17.0 -->
+
+    <!-- Core device repositories -->
+    <!-- Must be pushed into the Halcyon organizations without exception -->
+    <project name="device_motorola_lyriq" path="device/motorola/lyriq" remote="halcyon-device" />
+    <project name="device_motorola_lyriq-kernels" path="device/motorola/lyriq-kernels" remote="halcyon-device" />
+    <project name="vendor_motorola_lyriq" path="vendor/motorola/lyriq" remote="halcyon-blobs" />
+
+    <!-- Miscellaneous dependencies -->
+    <!-- Temporarily allowed to fetch misc deps outside of halcyon remotes -->
+    <!-- Once everything is merged to halcyon remotes, external remotes WILL NOT BE ALLOWED -->
+    <project name="hardware_motorola" path="hardware/motorola" remote="halcyon" />
+    <project name="hardware_mediatek" path="hardware/mediatek" remote="halcyon" />
+    <project name="device_mediatek_sepolicy_vndr" path="device/mediatek/sepolicy_vndr" remote="halcyon" />
+</manifest>
